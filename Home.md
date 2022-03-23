@@ -1,1 +1,1 @@
-Welcome to the StockF wiki!
+[Тык](https://github.com/nah990/StockF/wiki/StockF)
